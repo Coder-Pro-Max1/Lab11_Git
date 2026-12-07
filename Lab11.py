@@ -11,7 +11,7 @@ total_megabits = total_mb * 8
 # time = data size divided by upload speed
 transfer_seconds = total_megabits / upload_speed_mbps
 transfer_minutes = transfer_seconds / 60
-
+transfer_hours = transfer_minutes / 60
 total_backup_mb = total_mb * number_of_backup_copies
 total_backup_gb = total_backup_mb / 1024
 
@@ -20,5 +20,6 @@ print("Total storage (MB):", total_mb)
 print("Approx. total storage (GB):", round(total_gb,2))
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
+print("Ideal transfer time (hours):", round(transfer_hours, 2))
 print("Storage needed for backups (MB):", total_backup_mb)
 print("Storage needed for backups (GB):", total_backup_gb)
